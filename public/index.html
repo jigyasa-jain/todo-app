@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="authBox">
+    <h2 id="formTitle">Login</h2>
+    <input type="text" id="name" placeholder="Name" class="hidden" />
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="submitAuth()" id="submitBtn">Login</button>
+    <p><button onclick="switchMode()" id="switchBtn">Go to Signup</button></p>
+  </div>
+
+  <div id="todoBox" class="hidden">
+    <h2>My Todos <button onclick="logout()">Logout</button></h2>
+    <input type="text" id="titleInput" placeholder="New todo..." />
+    <button onclick="addTodo()">Add</button>
+    <div id="list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
